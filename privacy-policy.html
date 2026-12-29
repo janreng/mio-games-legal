@@ -21,10 +21,10 @@
 <body>
 
 <h1>Privacy Policy — My Bistro Story</h1>
-<p class="meta">Published by <strong>MiO Games</strong> · Last updated: 18 August 2026</p>
+<p class="meta">Published by <strong>MiO Games</strong> · Last updated: 29 December 2026</p>
 
-<p>This policy explains what data the mobile game <strong>My Bistro Story</strong>
-(<code>com.mio.bistro.merge.story.game</code>) collects, why it is collected, and how you can have it
+<p>This policy explains what data the mobile game <strong>CanCook: My Bistro Story</strong>
+(<code>com.odglobal.can.cook.bistro.story</code>) collects, why it is collected, and how you can have it
 deleted. It applies to the Android version of the game distributed by MiO Games.</p>
 
 <h2>1. Data we collect</h2>
@@ -32,13 +32,30 @@ deleted. It applies to the Android version of the game distributed by MiO Games.
   <tr><th>Data</th><th>Why</th><th>Collected by</th></tr>
   <tr>
     <td>Game progress (restaurant level, currencies, unlocked dishes and staff, settings)</td>
-    <td>To save your game and restore it when you reinstall or switch device — only if you choose to sign in for cloud save</td>
+    <td>To back up your game. After the opening tutorial, or when you make a purchase, the game automatically creates a guest
+    account for you and stores your progress on our server. Sign in if you want to restore it after reinstalling or on another device</td>
     <td>Supabase (our own backend)</td>
   </tr>
   <tr>
-    <td>Email address and account identifier of the Google account you sign in with</td>
-    <td>To identify which cloud save belongs to you. Only collected if you use the optional sign-in; the game is fully playable without it</td>
-    <td>Supabase Auth, Google Sign-In</td>
+    <td>Player ID (a random identifier we generate), a random installation identifier and a device identifier</td>
+    <td>To connect your cloud save to your game, detect save conflicts between devices and help you when you contact support</td>
+    <td>Supabase (our own backend)</td>
+  </tr>
+  <tr>
+    <td>Email address, name, profile picture and account identifier of the Google or Facebook account you sign in with</td>
+    <td>To link your account to your Player ID and to show your profile. Only collected if you use the optional sign-in; the game is fully playable without it</td>
+    <td>Supabase Auth, Google Sign-In, Facebook Login</td>
+  </tr>
+  <tr>
+    <td>Shop name, avatar, restaurant layout, scores, friends list and chat messages</td>
+    <td>To run the leaderboard, friends, visits and chat. Only used if you sign in. Your shop name, avatar, restaurant and
+    scores, and messages you post in global chat, are visible to other players</td>
+    <td>Supabase (our own backend)</td>
+  </tr>
+  <tr>
+    <td>Advertising identifier, IP address, device information and how you interact with ads</td>
+    <td>To show ads, limit how often you see them, measure them and prevent fraud. Depending on your region and settings, ads may be personalised</td>
+    <td>AppLovin MAX and its ad partners (see section 5)</td>
   </tr>
   <tr>
     <td>Anonymous usage and gameplay events, approximate country, device model, OS version, app version</td>
@@ -63,9 +80,9 @@ deleted. It applies to the Android version of the game distributed by MiO Games.
 </table>
 
 <div class="box">
-  <strong>We do not</strong> collect your name, phone number, contacts, photos, precise location, or
-  microphone/camera data. We do not sell your personal data, and we do not use it for advertising
-  profiling. Payment card details are handled entirely by Google Play — they never reach us.
+  <strong>We do not</strong> collect your phone number, contacts, photos, precise location, or
+  microphone/camera data. Our advertising partners may use the advertising identifier to personalise ads; you can reset or
+  delete it in your device settings. Payment card details are handled entirely by Google Play — they never reach us.
 </div>
 
 <h2>2. Children</h2>
@@ -74,17 +91,22 @@ children under 13. If you believe a child has provided us with personal data, co
 below and we will delete it.</p>
 
 <h2>3. How long we keep data</h2>
-<p>Cloud save data is kept while your account exists, so that you can restore your progress. Analytics
-and crash data are retained according to Google Firebase's default retention periods. If you never sign
-in, your progress stays only on your device and is removed when you uninstall the game.</p>
+<p>If you signed in, your cloud save is kept while your account exists, so that you can restore your progress.
+Guest accounts that have not backed up for 90 days and never made a purchase are deleted automatically, together with their
+cloud save. Global chat messages are deleted after 7 days and private messages after 90 days. Analytics and crash data are
+retained according to Google Firebase's default retention periods. Uninstalling the game removes the data on your device,
+but not the copy on our server.</p>
 
 <h2>4. Your rights — including deleting your data</h2>
-<p>You can ask us to show you, correct, or delete the data associated with your account. To request
-deletion of your cloud save and account, email
-<strong><a href="mailto:giangnb.it@gmail.com">giangnb.it@gmail.com</a></strong> from the address you
-signed in with, with the subject <em>"Delete my data"</em>. We will delete the account and its cloud
-save within 30 days and confirm by email.</p>
-<p>You can also simply play without signing in, and uninstall the game to remove all local data.</p>
+<p>You can ask us to show you, correct, or delete the data associated with your account.</p>
+<ul>
+  <li><strong>If you never signed in:</strong> open Settings &gt; Delete Account in the game while connected to the internet.
+      This deletes your guest account and its cloud save from our server and all data on your device.</li>
+  <li><strong>If you signed in, or cannot open the game:</strong> email
+      <strong><a href="mailto:giangnb.it@gmail.com">giangnb.it@gmail.com</a></strong> with the subject
+      <em>"Delete my data"</em>, from the address you signed in with or with your Player ID (shown at the bottom of Settings).
+      We will delete the account and its cloud save within 30 days and confirm by email.</li>
+</ul>
 
 <h2>5. Third-party services</h2>
 <p>These providers process data on our behalf. Their own privacy policies apply:</p>
@@ -95,6 +117,11 @@ save within 30 days and confirm by email.</p>
       <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
   <li>Supabase (cloud save storage and authentication) —
       <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a></li>
+  <li>AppLovin MAX (advertising) —
+      <a href="https://www.applovin.com/privacy/" target="_blank" rel="noopener">applovin.com/privacy</a>. Ads may be served by
+      its partners: Google AdMob, Meta Audience Network, Mintegral, Moloco, Pangle (ByteDance), Unity Ads and Liftoff (Vungle)</li>
+  <li>Meta (Facebook Login) —
+      <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener">facebook.com/privacy/policy</a></li>
   <li>Unity (In-App Purchasing) —
       <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener">unity.com/legal/game-player-and-app-user-privacy-policy</a></li>
 </ul>
@@ -102,10 +129,10 @@ save within 30 days and confirm by email.</p>
 <h2>6. Data transfers and security</h2>
 <p>Data may be processed on servers outside your country, including in the United States and the
 European Union, by the providers listed above. Connections between the game and our backend are
-encrypted (HTTPS/TLS), and cloud save access is restricted to the signed-in account it belongs to.</p>
+encrypted (HTTPS/TLS), and cloud save access is restricted to the account it belongs to.</p>
 
 <h2>7. Changes to this policy</h2>
-<p>If we add a service that changes what we collect — for example advertising or attribution — we will
+<p>If we add a service that changes what we collect — for example install attribution — we will
 update this page and the "Last updated" date before that version of the game is released.</p>
 
 <h2>8. Contact</h2>
